@@ -8,33 +8,37 @@
   <link rel="stylesheet" href="assets/css/index.css">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Serif:wght@400;700&family=IBM+Plex+Sans:wght@400;700&display=swap" rel="stylesheet">  
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Serif:wght@400;700&family=IBM+Plex+Sans:wght@400;700&family=IBM+Plex+Mono:wght@700&display=swap" rel="stylesheet">  
   <script src="https://kit.fontawesome.com/edebe2a068.js" crossorigin="anonymous"></script>
   <title>Kreshy - Junior Developer</title>
 </head>
 <body>
   <header id="site-header" class="site-header">
-    <a href="index.html">
+    <div class="header-left">
+      <a href="index.html">
         <div id="site-logo" class="site-logo">
-            <p class="logo-text">Kreshy</p>
+          <p class="logo-text">Kreshy</p>
         </div>
-    </a>
-    <p>Teaching myself to code; learning one mistake at a time.</p>
-    <nav id="site-nav" class="site-nav" aria-label="Site Navigation">
+      </a>
+      <nav id="site-nav" class="site-nav" aria-label="Site Navigation">
         <ul id="site-nav-links" class="site-nav-links">
-            <li><a id="navlink-home" class="navbtn active" href="index.html">Home</a></li>
-            <li><a id="navlink-about" class="navbtn" href="about.html">About</a></li>
-            <li><a id="navlink-projects" class="navbtn" href="projects.html">Projects</a></li>
-            <li><a id="navlink-contact" class="navbtn" href="contact.html">Contact</a></li>
+          <li><a id="navlink-home" class="navbtn active" href="index.html">Home</a></li>
+          <li><a id="navlink-about" class="navbtn" href="about.html">About</a></li>
+          <li><a id="navlink-projects" class="navbtn" href="projects.html">Projects</a></li>
+          <li><a id="navlink-contact" class="navbtn" href="contact.html">Contact</a></li>
         </ul>
-    </nav>
-    <nav id="social-nav" class="social-nav" aria-label="Social Links">
+      </nav>
+    </div>
+    <div class="header-right">
+      <p>Teaching myself to code; learning one mistake at a time.</p>
+      <nav id="social-nav" class="social-nav" aria-label="Social Links">
         <ul id="social-nav-links" class="social-nav-links">
-            <li><a id="sociallink-github" class="socialbtn" href="https://github.com/Kreshtaa" target="_blank" rel="noopener noreferrer"><i class="fab fa-github"></i></a></li>
-            <li><a id="sociallink-email" class="socialbtn" href="mailto:kresh@kreshy.com" target="_blank" rel="noopener noreferrer"><i class="fas fa-envelope"></i></a></li>
-            <li><a id="sociallink-bluesky" class="socialbtn" href="https://bsky.app/profile/kreshy.com" target="_blank" rel="noopener noreferrer"><i class="fab fa-bluesky"></i></a></li>
+          <li><a id="sociallink-github" class="socialbtn" href="https://github.com/Kreshtaa" target="_blank" rel="noopener noreferrer"><i class="fab fa-github"></i></a></li>
+          <li><a id="sociallink-email" class="socialbtn" href="mailto:kresh@kreshy.com" target="_blank" rel="noopener noreferrer"><i class="fas fa-envelope"></i></a></li>
+          <li><a id="sociallink-bluesky" class="socialbtn" href="https://bsky.app/profile/kreshy.com" target="_blank" rel="noopener noreferrer"><i class="fab fa-bluesky"></i></a></li>
         </ul>
-    </nav>
+      </nav>
+    </div>
   </header>
   <main>
     <section id="hero" class="hero">
@@ -44,7 +48,7 @@
     </section>
   </main>
   <footer id="site-footer" class="site-footer">
-    <a id="footer-link-privacy" href="privacy.html">Privacy Policy</a>
+    <a id="footer-link-privacy" class="footerlink" href="privacy.html">Privacy Policy</a>
     <p id="copyright">&copy; 2026 Kreshy</p>
   </footer>
 </body>

@@ -1,7 +1,62 @@
 * {
     box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+:root {
+    --font-heading: "IBM Plex Serif", serif;
+    --font-body: "IBM Plex Sans", sans-serif;
+    --font-mono: "IBM Plex Mono", monospace;
+
+    --text-body: 1rem;
+    --leading-body: 1.7;
+    --text-small: 0.9rem;
+    --text-extra-small: 0.8rem;
+
+    --background-color-1: #cdf8d1;
+    --background-color-2: #dcf9fa;
+    --background-color-3: #fbe8ff;
+
+    --text-color-1: #0d0717;
+    --text-color-3: #170716;
 }
 
 body {
     margin: 0;
+    font-family: var(--font-body);
+    font-size: var(--text-body);
+    line-height: var(--leading-body);
+    min-height: 100vh;
+    background: linear-gradient(to top, var(--background-color-3), var(--background-color-2), var(--background-color-1));
+}
+
+.logo-text {
+    font-family: var(--font-mono);
+    font-weight: 700;
+    font-size: 1.4rem;
+}
+
+.site-header {
+    display: flex;
+    justify-content: space-between;
+}
+
+.header-left, .header-right {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.site-nav-links, .social-nav-links {
+    list-style: none;
+    display: flex;
+    gap: 1rem;
+    padding: 0;
+    margin: 0;
+}
+
+.navbtn, .socialbtn, .cta-btn, .footerlink, .navbtn:visited, .socialbtn:visited, .cta-btn:visited, .footerlink:visited {
+    text-decoration: none;
+    color: inherit;
 }
