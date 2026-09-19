@@ -17,18 +17,34 @@
     --background-color-1: #cdf8d1;
     --background-color-2: #dcf9fa;
     --background-color-3: #fbe8ff;
+    --header-bg: #5cba6c5c;
+    --footer-bg: #dafcde;
 
     --text-color-1: #0d0717;
-    --text-color-3: #170716;
+    --text-color-2: #170716;
+
+    --border-color-1: rgba(186, 186, 186, 0.5);
+
+    --nav-btn-base-bg: #6fcb8e;
+    --nav-btn-hover-bg: #4caf6e;
+    --social-btn-base-bg: #49875e;
+    --social-btn-hover-bg: #3a6b4c;
 }
 
 body {
+    display: flex;
+    flex-direction: column;
     margin: 0;
     font-family: var(--font-body);
     font-size: var(--text-body);
     line-height: var(--leading-body);
+    color: var(--text-color-2);
     min-height: 100vh;
     background: linear-gradient(to top, var(--background-color-3), var(--background-color-2), var(--background-color-1));
+}
+
+main {
+    flex: 1;
 }
 
 .logo-text {
@@ -37,9 +53,33 @@ body {
     font-size: 1.4rem;
 }
 
+.site-logo-link, .site-logo, .logo-text {
+    color: var(--text-color-1);
+    text-decoration: none;
+}
+
+.logo-text::before {
+    content: "[";
+    margin-right: 0.2rem;
+}
+
+.logo-text::after {
+    content: "]";
+    margin-left: 0.2rem;
+}
+
 .site-header {
     display: flex;
     justify-content: space-between;
+    position: sticky;
+    top: 0;
+    padding: 0.5rem 1rem 1rem 1rem;
+    border-bottom: 1px solid var(--border-color-1);
+    border-radius: 12px;
+    background-color: var(--header-bg);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+
 }
 
 .header-left, .header-right {
@@ -58,5 +98,30 @@ body {
 
 .navbtn, .socialbtn, .cta-btn, .footerlink, .navbtn:visited, .socialbtn:visited, .cta-btn:visited, .footerlink:visited {
     text-decoration: none;
+    font-family: var(--font-mono);
     color: inherit;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-heading);
+    color: var(--text-color-1);
+}
+
+.navbtn {
+    padding: 0.35rem 0.8rem;
+    border-radius: 4px;
+    border: 1px solid var(--border-color-1);
+    background-color: var(--nav-btn-base-bg);
+}
+
+.socialbtn {
+    color: var(--social-btn-base-bg);
+}
+
+.navbtn:hover {
+    background-color: var(--nav-btn-hover-bg);
+}
+
+.socialbtn:hover {
+    color: var(--social-btn-hover-bg);
 }
