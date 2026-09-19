@@ -14,21 +14,31 @@
     --text-small: 0.9rem;
     --text-extra-small: 0.8rem;
 
-    --background-color-1: #cdf8d1;
+    --background-color-1: #c4eecb;
     --background-color-2: #dcf9fa;
-    --background-color-3: #fbe8ff;
+    --background-color-3: #ecdbf5;
     --header-bg: #5cba6c5c;
-    --footer-bg: #dafcde;
+    --footer-bg: var(--header-bg);
 
     --text-color-1: #0d0717;
     --text-color-2: #170716;
 
-    --border-color-1: rgba(186, 186, 186, 0.5);
+    --shadow-color-1: #17071634;
+    --shadow-color-2: #17071648;
+    --header-shadow: 0 4px 12px var(--shadow-color-1);
+    --footer-shadow: 0 -4px 12px var(--shadow-color-1);
 
     --nav-btn-base-bg: #6fcb8e;
     --nav-btn-hover-bg: #4caf6e;
-    --social-btn-base-bg: #49875e;
-    --social-btn-hover-bg: #3a6b4c;
+    /* Side note: at this point I'm about to throw my laptop out the window. I hate colors. */
+
+    --cta-btn-base-bg: var(--nav-btn-hover-bg);
+    --cta-btn-hover-bg: #3a8f57;
+
+    --focus-outline-color: #9c36b5;
+
+    --link-base-color: #1b4332;
+    --link-hover-color: #123024;
 }
 
 body {
@@ -40,7 +50,7 @@ body {
     line-height: var(--leading-body);
     color: var(--text-color-2);
     min-height: 100vh;
-    background: linear-gradient(to top, var(--background-color-3), var(--background-color-2), var(--background-color-1));
+    background: linear-gradient(to bottom, var(--background-color-1), var(--background-color-2), var(--background-color-3), var(--background-color-2), var(--background-color-1));
 }
 
 main {
@@ -74,12 +84,11 @@ main {
     position: sticky;
     top: 0;
     padding: 0.5rem 1rem 1rem 1rem;
-    border-bottom: 1px solid var(--border-color-1);
-    border-radius: 12px;
+    border-radius: 0 0 12px 12px;
     background-color: var(--header-bg);
     backdrop-filter: blur(10px);
     -webkit-backdrop-filter: blur(10px);
-
+    box-shadow: var(--header-shadow);
 }
 
 .header-left, .header-right {
@@ -88,12 +97,31 @@ main {
     justify-content: space-between;
 }
 
+.header-right p {
+    margin-top: 0.5rem;}
+
 .site-nav-links, .social-nav-links {
     list-style: none;
     display: flex;
     gap: 1rem;
     padding: 0;
-    margin: 0;
+    margin: 0.5rem 0 0 0;
+}
+
+.site-footer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 0.5rem;
+    border-radius: 12px 12px 0 0;
+    background-color: var(--footer-bg);
+    box-shadow: var(--footer-shadow);
+}
+
+.footer-contents {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
 }
 
 .navbtn, .socialbtn, .cta-btn, .footerlink, .navbtn:visited, .socialbtn:visited, .cta-btn:visited, .footerlink:visited {
@@ -109,19 +137,64 @@ h1, h2, h3, h4, h5, h6 {
 
 .navbtn {
     padding: 0.35rem 0.8rem;
-    border-radius: 4px;
-    border: 1px solid var(--border-color-1);
+    border-radius: 6px;
     background-color: var(--nav-btn-base-bg);
+    box-shadow: 0 2px 3px var(--shadow-color-1);
+    transition: background-color 0.3s ease, box-shadow 0.3s ease;
+
 }
 
 .socialbtn {
-    color: var(--social-btn-base-bg);
+    padding: 0.5rem;
+    background-color: var(--nav-btn-base-bg);
+    border-radius: 50%;
+    box-shadow: 0 2px 3px var(--shadow-color-1);
+    transition: background-color 0.3s ease, box-shadow 0.3s ease;
+
 }
 
 .navbtn:hover {
     background-color: var(--nav-btn-hover-bg);
+    box-shadow: 0 2px 3px 1px var(--shadow-color-2);
 }
 
 .socialbtn:hover {
-    color: var(--social-btn-hover-bg);
+    background-color: var(--nav-btn-hover-bg);
+    box-shadow: 0 3px 5px var(--shadow-color-2);
+}
+
+.cta-btn {
+    padding: 1rem 2rem;
+    border-radius: 16px;
+    background-color: var(--cta-btn-base-bg);
+    box-shadow: 0 2px 3px var(--shadow-color-1);
+    transition: background-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.cta-btn:hover {
+    background-color: var(--cta-btn-hover-bg);
+    box-shadow: 0 2px 3px 1px var(--shadow-color-2);
+}
+
+.cta-btn:active {
+    background-color: var()
+}
+
+a {
+    color: var(--link-base-color);
+    transition: color 0.3s ease, box-shadow 0.3s ease;
+}
+
+a:hover {
+    color: var(--link-hover-color);
+}
+
+a:active {
+    color: var(--link-hover-color);
+    box-shadow: 0 2px 4px var(--shadow-color-1);
+}
+
+.site-logo-link:focus-visible, .navbtn:focus-visible, .socialbtn:focus-visible, .footerlink:focus-visible, .cta-btn:focus-visible, a:focus-visible {
+    outline: 3px solid var(--focus-outline-color);
+    outline-offset: 3px;
 }
