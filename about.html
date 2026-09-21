@@ -14,27 +14,30 @@
 </head>
 <body>
   <header id="site-header" class="site-header">
-    <div class="header-left">
-      <a href="index.html">
-        <div id="site-logo" class="site-logo">
+    <div class="header-top">
+      <a id="site-logo-link" class="site-logo-link" href="index.html">
+        <div id="site-logo-div" class="site-logo">
           <p class="logo-text">Kreshy</p>
         </div>
       </a>
+      <div class="burgerdiv">
+        <button id="hamburger-toggle" class="hamburger" type="button" aria-expanded="false" aria-label="Navigation Menu" aria-controls="header-bottom"><i class="fas fa-bars"></i></button>
+        <p>Teaching myself to code; learning one mistake at a time.</p>
+      </div>
+    </div>
+    <div id="header-bottom" class="header-bottom">
       <nav id="site-nav" class="site-nav" aria-label="Site Navigation">
         <ul id="site-nav-links" class="site-nav-links">
           <li><a id="navlink-home" class="navbtn" href="index.html">Home</a></li>
-          <li><a id="navlink-about" class="navbtn" aria-current="page" href="about.html">&gt; About &lt;</a></li>
+          <li><a id="navlink-about" class="navbtn" aria-current="page" href="about.html"><span aria-hidden="true">&gt;</span> About <span aria-hidden="true">&lt;</span></a></li>
           <li><a id="navlink-projects" class="navbtn" href="projects.html">Projects</a></li>
           <li><a id="navlink-contact" class="navbtn" href="contact.html">Contact</a></li>
         </ul>
       </nav>
-    </div>
-    <div class="header-right">
-      <p>Teaching myself to code; learning one mistake at a time.</p>
       <nav id="social-nav" class="social-nav" aria-label="Social Links">
         <ul id="social-nav-links" class="social-nav-links">
           <li><a id="sociallink-github" class="socialbtn" href="https://github.com/Kreshtaa" target="_blank" rel="noopener noreferrer"><i class="fab fa-github"></i></a></li>
-          <li><a id="sociallink-email" class="socialbtn" href="mailto:kresh@kreshy.com" target="_blank" rel="noopener noreferrer"><i class="fas fa-envelope"></i></a></li>
+          <li><a id="sociallink-email" class="socialbtn" href="mailto:kresh@kreshy.com"><i class="fas fa-envelope"></i></a></li>
           <li><a id="sociallink-bluesky" class="socialbtn" href="https://bsky.app/profile/kreshy.com" target="_blank" rel="noopener noreferrer"><i class="fab fa-bluesky"></i></a></li>
         </ul>
       </nav>

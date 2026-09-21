@@ -80,6 +80,7 @@ main {
 
 .site-header {
     display: flex;
+    flex-direction: column;
     justify-content: space-between;
     position: sticky;
     top: 0;
@@ -91,13 +92,12 @@ main {
     box-shadow: var(--header-shadow);
 }
 
-.header-left, .header-right {
+.header-top, .header-bottom {
     display: flex;
-    flex-direction: column;
     justify-content: space-between;
 }
 
-.header-right p {
+.header-top p {
     margin-top: 0.5rem;}
 
 .site-nav-links, .social-nav-links {
@@ -158,9 +158,17 @@ h1, h2, h3, h4, h5, h6 {
     box-shadow: 0 2px 3px 1px var(--shadow-color-2);
 }
 
+.navbtn:active {
+    box-shadow: none;
+}
+
 .socialbtn:hover {
     background-color: var(--nav-btn-hover-bg);
     box-shadow: 0 3px 5px var(--shadow-color-2);
+}
+
+.socialbtn:active {
+    box-shadow: none;
 }
 
 .cta-btn {
@@ -177,12 +185,12 @@ h1, h2, h3, h4, h5, h6 {
 }
 
 .cta-btn:active {
-    background-color: var()
+    box-shadow: none;
 }
 
 a {
     color: var(--link-base-color);
-    transition: color 0.3s ease, box-shadow 0.3s ease;
+    transition: color 0.3s ease;
 }
 
 a:hover {
@@ -191,10 +199,13 @@ a:hover {
 
 a:active {
     color: var(--link-hover-color);
-    box-shadow: 0 2px 4px var(--shadow-color-1);
 }
 
 .site-logo-link:focus-visible, .navbtn:focus-visible, .socialbtn:focus-visible, .footerlink:focus-visible, .cta-btn:focus-visible, a:focus-visible {
     outline: 3px solid var(--focus-outline-color);
     outline-offset: 3px;
+}
+
+@media (min-width: 870px) {
+
 }
