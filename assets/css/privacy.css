@@ -1,0 +1,36 @@
+main {
+    max-width: 800px;
+    width: 80vw;
+    margin: 32px auto;
+}
+
+h2 {
+    margin-top: 2rem;
+}
+
+h3 {
+    margin-top: 1.5rem;
+}
+
+h4 {
+    margin-top: 1rem;
+}
+
+main p, main ul, main dl {
+    margin-bottom: 1rem;
+    margin-top: 0.75rem;
+}
+
+main ul {
+    margin-left: 1rem;
+}
+
+dt {
+    font-family: var(--font-mono);
+    text-transform: uppercase;
+    font-size: var(--text-small);
+}
+
+dd {
+    margin-bottom: 1rem;
+}
