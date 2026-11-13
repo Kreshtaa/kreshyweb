@@ -8,7 +8,7 @@
   <link rel="stylesheet" href="assets/css/contact.css">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Serif:wght@400;700&family=IBM+Plex+Sans:wght@400;700&family=IBM+Plex+Mono:wght@700&display=swap" rel="stylesheet">  
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Serif:wght@400;700&family=IBM+Plex+Sans:wght@400;700&family=IBM+Plex+Mono:wght@400;700&display=swap" rel="stylesheet">  
   <script src="https://kit.fontawesome.com/edebe2a068.js" crossorigin="anonymous"></script>
   <title>Kreshy - I'm waiting to hear from you!</title>
 </head>
@@ -31,7 +31,7 @@
           <li><a id="navlink-home" class="navbtn" href="index.html">Home</a></li>
           <li><a id="navlink-about" class="navbtn" href="about.html">About</a></li>
           <li><a id="navlink-projects" class="navbtn" href="projects.html">Projects</a></li>
-          <li><a id="navlink-contact" class="navbtn" aria-current="page" href="contact.html"><span aria-hidden="true">&gt;</span> <span aria-hidden="true">Contact &lt;</span></a></li>
+          <li><a id="navlink-contact" class="navbtn" aria-current="page" href="contact.html"><span aria-hidden="true">&gt;</span> Contact <span aria-hidden="true">&lt;</span></a></li>
         </ul>
       </nav>
       <nav id="social-nav" class="social-nav" aria-label="Social Links">
@@ -44,7 +44,39 @@
     </div>
   </header>
   <main>
-
+    <div class="main-card">
+      <div class="text-half">
+        <h1>Contact me!</h1>
+        <p>Have any questions? Thoughts? Suggestions? I'm excited to hear them! So please don't hesitate to send me a message!</p>
+        <p>If you would like to know how this contact form handles the data you enter, have a look at my <a href="privacy.html">Privacy Policy</a>.</p>
+      </div>
+      <div class="form-half">
+        <!-- TODO: action attribute needs to point to cloudflare worker route. Not configured yet so TBD UWU -->
+        <form id="contact-form" method="POST" action="">
+          <div class="field">
+           <label for="name-field">Your name:</label>
+           <input required autocomplete="name" type="text" id="name-field" name="name" placeholder="Your name or alias...">
+          </div>
+          <div class="field">
+            <label for="email-field">Your email address:</label>
+            <input required autocomplete="email" type="email" id="email-field" name="email" placeholder="Your email address...">
+          </div>
+          <div class="field-aux" aria-hidden="true">
+            <label for="subject-field">Subject:</label>
+            <input type="text" id="subject-field" name="subject" placeholder="What's this about?" tabindex="-1" autocomplete="off">
+          </div>
+          <div class="field-aux" aria-hidden="true">
+            <label for="topic-field">Topic:</label>
+            <input type="text" id="topic-field" name="topic" value="General inquiry" tabindex="-1" autocomplete="off">
+          </div>
+          <div class="field">
+            <label for="message-field">Message:</label>
+            <textarea required id="message-field" name="message" rows="4" maxlength="1000" placeholder="Your message goes here..."></textarea>
+          </div>
+          <button class="cta-btn" type="submit">Send Message</button>
+        </form>
+      </div>
+    </div>
   </main>
   <footer id="site-footer" class="site-footer">
     <div id="footer-contents" class="footer-contents">

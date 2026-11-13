@@ -4,6 +4,7 @@
     padding: 0;
 }
 
+
 :root {
     --font-heading: "IBM Plex Serif", serif;
     --font-body: "IBM Plex Sans", sans-serif;
@@ -20,8 +21,8 @@
     --header-bg: #aedbb2;
     --footer-bg: var(--header-bg);
 
-    --text-color-1: #0d0717;
-    --text-color-2: #170716;
+    --text-color-1: #0f081b;
+    --text-color-2: #1e091c;
 
     --shadow-color-1: #17071634;
     --shadow-color-2: #17071648;
@@ -41,6 +42,12 @@
     --link-hover-color: #123024;
 }
 
+/* Avoids big white bar above on screen keyboard on iOS and maybe other mobile devices (not tested)
+Instead turns into big green bar which is better :) */
+html {
+    background-color: var(--footer-bg);
+}
+
 body {
     display: flex;
     flex-direction: column;
@@ -49,7 +56,7 @@ body {
     font-size: var(--text-body);
     line-height: var(--leading-body);
     color: var(--text-color-2);
-    min-height: 100vh;
+    min-height: 100dvh;
     background: linear-gradient(to bottom, var(--background-color-1), var(--background-color-2), var(--background-color-3), var(--background-color-2), var(--background-color-1));
 }
 
@@ -88,6 +95,9 @@ main {
     border-radius: 0 0 12px 12px;
     background-color: var(--header-bg);
     box-shadow: var(--header-shadow);
+    /* This is to avoid an issue on iOS where content renders above the nav menu when it is open. */
+    z-index: 7777;
+    isolation: isolate;
 }
 
 .header-top {
@@ -157,6 +167,8 @@ main {
     text-decoration: none;
     font-family: var(--font-mono);
     color: inherit;
+    font-weight: 700;
+    cursor: pointer;
 }
 
 h1, h2, h3, h4, h5, h6 {
@@ -184,8 +196,7 @@ h1, h2, h3, h4, h5, h6 {
 
 .hamburger {
     border: none;
-    font-size: inherit;
-    
+    font-size: inherit;    
 }
 
 .navbtn:hover {
@@ -207,19 +218,23 @@ h1, h2, h3, h4, h5, h6 {
 }
 
 .cta-btn {
+    display: inline-block;
     padding: 1rem 2rem;
+    border: none;
     border-radius: 16px;
+    font-size: inherit;
+    line-height: inherit;
     background-color: var(--cta-btn-base-bg);
     box-shadow: 0 2px 3px var(--shadow-color-1);
     transition: background-color 0.3s ease, box-shadow 0.3s ease;
 }
 
-.cta-btn:hover {
+.cta-btn:hover:not(:disabled) {
     background-color: var(--cta-btn-hover-bg);
     box-shadow: 0 2px 3px 1px var(--shadow-color-2);
 }
 
-.cta-btn:active {
+.cta-btn:active:not(:disabled) {
     box-shadow: none;
 }
 
@@ -267,5 +282,11 @@ a:active {
 @media (min-width: 620px) {
     .burgerdiv p {
         display: inline-block;
+    }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+    html {
+        scroll-behavior: smooth;
     }
 }

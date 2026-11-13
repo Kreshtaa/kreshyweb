@@ -29,6 +29,7 @@ dt {
     font-family: var(--font-mono);
     text-transform: uppercase;
     font-size: var(--text-small);
+    font-weight: 700;
 }
 
 dd {
