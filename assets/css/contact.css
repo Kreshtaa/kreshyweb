@@ -2,6 +2,7 @@
     --card-bg: #ffffff4d;
     --error-outline-color: #f63b3b;
     --error-text-color: #690909;
+    --error-banner-bg: #c97a8a;
 }
 
 main {
@@ -11,6 +12,25 @@ main {
     display: flex;
     flex-direction: column;
     justify-content: center;
+}
+
+/* Keeps the error-banner's display property from overriding the hidden attribute when closed */
+.error-banner[hidden] {
+    display: none;
+}
+
+/* Side note: I basically gave up on this banner styling. It was worse than the entirety of global.css. If this ever gets broken, I am not fixing it, just removing it. */
+.error-banner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0.4rem 0.5rem;
+    margin: 0 -1rem -1rem;
+    margin-top: 1rem;
+    border-radius: 12px;
+    box-shadow: var(--header-shadow);
+    background-color: var(--error-banner-bg);
+    color: var(--text-color-1);
 }
 
 /* Halves sit side by side while each can get ~280px, and stack otherwise. */
