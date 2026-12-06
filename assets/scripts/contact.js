@@ -123,6 +123,8 @@ async function handleSubmit(event) {
     const data = {
         name: normalizeLine(nameInput.value),
         email: normalizeLine(emailInput.value),
+        subject: subjectInput,
+        topic: topicInput,
         message: normalizeMessage(messageInput.value),
     };
 
