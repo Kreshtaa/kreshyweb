@@ -48,14 +48,17 @@
       <h1>Projects</h1>
       <p>These are the various things I've built. If you see one you'd like to learn more about, click the button on the card to be taken to its GitHub repository.</p>
       <p>Or if you would like to see more of what I've been tinkering with, visit <a rel="noopener noreferrer" target="_blank" href="https://github.com/Kreshtaa">my GitHub profile</a>!</p>
-      <!-- This template will be cloned per project and hydrated with data from projects.json once JS and projects.json are implemented-->
+      <noscript>
+        <p>The project list needs JavaScript to load. You can browse all my projects on <a rel="noopener noreferrer" target="_blank" href="https://github.com/Kreshtaa">my GitHub</a> instead.</p>
+      </noscript>
+      <!-- This template will be cloned per project and hydrated by projects.js with data from projects.json -->
       <div id="project-grid" class="project-grid">
         <template id="project-card-template">
           <div class="project-card">
             <img class="project-img" src="" alt="">
             <h2 class="project-title"></h2>
             <p class="project-description"></p>
-            <button type="button" class="expand-btn" aria-expanded="false" aria-label="Expand project description">Read more&hellip;</button>
+            <button type="button" class="expand-btn" aria-expanded="false">Read more&hellip;</button>
             <a href="" class="project-button" target="_blank" rel="noopener noreferrer">View on GitHub</a>
           </div>
         </template>
@@ -69,5 +72,6 @@
     </div>
   </footer>
   <script src="assets/scripts/navmenu.js"></script>
+  <script src="assets/scripts/projects.js"></script>
 </body>
 </html>
