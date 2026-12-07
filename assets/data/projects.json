@@ -21,7 +21,7 @@
         "image": "/assets/images/herbaceous-border.jpg"
     },
     {
-        "id":"curseforge-mc-server-compose",
+        "id": "curseforge-mc-server-compose",
         "name": "curseforge-mc-server-compose",
         "description": "A Docker Compose configuration utilizing a playit.gg tunnel, itzg/minecraft-server, and CurseForge API, for running a modded Minecraft server with automated backups - all without opening any ports, mind you. I threw this together for my own personal use on my home server, and it has done the trick for me thus far, which is why I decided to share it on github as well. I plan on adapting this setup for a vanilla Minecraft survival server in the future, with plugins instead of mods.",
         "repo": "https://github.com/Kreshtaa/curseforge-mc-server-compose",
