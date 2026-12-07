@@ -58,6 +58,15 @@ main {
     padding: 0.5rem 1rem;
 }
 
+/* All of the project-title settings below work to keep the project cards at the same height.
+    the min-height calculation is necessary to artificially add the title padding back into the height equation after
+    global.css set the box-sizing to border-box. */
+.project-title {
+    display: flex;
+    align-items: flex-end;
+    min-height: calc(2lh + 1rem);
+}
+
 .project-card.expanded .project-description {
     -webkit-line-clamp: unset;
     line-clamp: unset;
