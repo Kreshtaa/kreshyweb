@@ -1,0 +1,118 @@
+:root {
+    --main-card-bg: #ffffff4d;
+    --project-card-bg: #e0e0e04d;
+}
+
+main {
+    max-width: 800px;
+    width: 80vw;
+    margin: 32px auto;
+    display: flex;
+    flex-direction: column;
+    /* justify-content: center works because the global body element has min-height of 100dvh 
+    and main has flex: 1 so it gets whatever's left over from the header and footer. */
+    justify-content: center;
+}
+
+.projects-section {
+    display: flex;
+    flex-direction: column;
+    padding: clamp(1.25rem, 4vw, 2rem);
+    border-radius: 12px;
+    background-color: var(--main-card-bg);
+    box-shadow: var(--header-shadow);
+}
+
+.projects-section > h1, .projects-section > p {
+    margin-bottom: 1rem;
+}
+
+.project-card {
+    display: flex;
+    flex-direction: column;
+    background-color: var(--project-card-bg);
+    box-shadow: var(--header-shadow);
+    border-radius: 12px;
+}
+
+.project-card img {
+    width: 100%;
+    aspect-ratio: 2/1;
+    object-fit: cover;
+    border-radius: 12px 12px 0 0;
+}
+
+.project-description {
+    font-size: var(--text-small);
+    display: -webkit-box;
+    -webkit-line-clamp: 4;
+    line-clamp: 4;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+    padding: 0 1rem;
+}
+/* grouped together to avoid repetition;
+    project-description must be handled above separately to avoid top/bottom padding
+    making collapsed text partially visibly render above expand-btn */
+.project-title, .expand-btn {
+    padding: 0.5rem 1rem;
+}
+
+.project-card.expanded .project-description {
+    -webkit-line-clamp: unset;
+    line-clamp: unset;
+}
+
+.expand-btn {
+    align-self: flex-start;
+    font-family: var(--font-mono);
+    font-size: var(--text-small);
+    background: none;
+    border: none;
+    color: var(--link-base-color);
+    text-decoration: underline;
+    cursor: pointer;
+    transition: color 0.3s ease;
+}
+
+.expand-btn:hover {
+    color: var(--link-hover-color);
+}
+
+.expand-btn:focus-visible {
+    outline: 3px solid var(--focus-outline-color);
+    outline-offset: 3px;
+}
+
+.project-button {
+    display: block;
+    text-align: center;
+    text-decoration: none;
+    background-color: var(--cta-btn-base-bg);
+    font-family: var(--font-mono);
+    font-size: var(--text-small);
+    color: var(--cta-btn-text-color);
+    padding: 0.5rem 1rem;
+    margin-top: 1rem;
+    border-radius: 0 0 12px 12px;
+    box-shadow: 0 2px 3px var(--shadow-color-1);
+    transition: background-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.project-button:hover {
+    background-color: var(--cta-btn-hover-bg);
+    box-shadow: 0 2px 3px 1px var(--shadow-color-2);
+}
+
+.project-button:focus-visible {
+    outline: 3px solid var(--focus-outline-color);
+    outline-offset: -3px;
+}
+
+.project-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 1rem;
+    align-items: start;
+    margin-top: 0.5rem;
+}
