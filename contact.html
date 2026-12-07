@@ -46,6 +46,11 @@
       <p id="error-banner-message"></p>
       <button type="button" id="error-dismiss-btn" aria-label="Dismiss error"><i class="fas fa-times" aria-hidden="true"></i></button>
     </div>
+    <noscript>
+      <div class="error-banner">
+        <p>The contact form requires JavaScript to function. Please email me directly at <a href="mailto:kresh@kreshy.com">kresh@kreshy.com</a></p>
+      </div>
+    </noscript>
   </header>
   <main>
     <div class="main-card">
@@ -55,7 +60,6 @@
         <p>If you would like to know how this contact form handles the data you enter, have a look at my <a href="privacy.html">Privacy Policy</a>.</p>
       </div>
       <div class="form-half">
-        <!-- TODO: action attribute needs to point to cloudflare worker route. Not configured yet so TBD UWU -->
         <form id="contact-form" method="POST" action="">
           <div class="field">
            <label for="name-field">Your name: *</label>
