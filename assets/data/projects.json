@@ -1,0 +1,37 @@
+[
+    {
+        "id": "kreshedit",
+        "name": "KreshEdit",
+        "description": "Modular browser-based save file editor for interactive novels, built with HTML, CSS, and plain old JavaScript. The current live version is hosted on Cloudflare Pages, just like this website, with all processing happening client-side which means no data leaves the user's browser. Each encoding format is implemented as a separate module so adding support for new formats is relatively simple.",
+        "repo": "https://github.com/Kreshtaa/KreshEdit",
+        "image": "/assets/images/kew-cherries.jpg"
+    },
+    {
+        "id": "kreshyweb",
+        "name": "kreshy.com",
+        "description": "This very same website, my own personal website and playground, built with vanilla HTML, CSS, and JavaScript. Hosted on Cloudflare Pages, which pulls and deploys the site from its GitHub repository, with a Cloudflare Worker forwarding contact form submissions to Resend for email delivery. It took me a while to put together since I wrote it from scratch. Goes to show that simple isn't always easy, but all in all it was a good learning experience and worth the time spent.",
+        "repo": "https://github.com/Kreshtaa/kreshyweb",
+        "image": "/assets/images/mill-house-roses.jpg"
+    },
+    {
+        "id": "mdt-local-account-setup",
+        "name": "mdt-local-account-setup",
+        "description": "A PowerShell two-part script for MDT (Microsoft Deployment Toolkit) pipelines that automates creating a local admin account and disabling the Windows built-in Administrator account. I used AI to assist in writing the script but I tested it thoroughly in virtual machines (I did not have an MDT deployment pipeline available to me). This was targeted at a refurbished laptop vendor I ordered a laptop from who were having trouble with automated local account creation after the MDT task sequence (they were shipping them to end users with built-in admin enabled which was a critical security concern to me). Whether or not they tried it after I sent it to them, I don't know, but it was a fun weekend project.",
+        "repo": "https://github.com/Kreshtaa/mdt-local-account-setup",
+        "image": "/assets/images/herbaceous-border.jpg"
+    },
+    {
+        "id":"curseforge-mc-server-compose",
+        "name": "curseforge-mc-server-compose",
+        "description": "A Docker Compose configuration utilizing a playit.gg tunnel, itzg/minecraft-server, and CurseForge API, for running a modded Minecraft server with automated backups - all without opening any ports, mind you. I threw this together for my own personal use on my home server, and it has done the trick for me thus far, which is why I decided to share it on github as well. I plan on adapting this setup for a vanilla Minecraft survival server in the future, with plugins instead of mods.",
+        "repo": "https://github.com/Kreshtaa/curseforge-mc-server-compose",
+        "image": "/assets/images/pillar-roses.jpg"
+    },
+    {
+        "id": "foldersorter",
+        "name": "FolderSorter",
+        "description": "Python CLI tool using argparse and shutil with optional dry-run and verbose output arguments that sorts files in a directory into categories based on file extensions. It also has some solid safety built in befitting something that directly touches user files - like filename collision handling with an appended counter, preventing the script itself from being moved, etc. This was the first thing I wrote myself properly (outside of freeCodeCamp exercises), and my first time working with shutil and argparse (Claude was instructing me but I did the heavy lifting), so obviously it's by no means perfect, but it IS mine and I am proud of it.",
+        "repo": "https://github.com/Kreshtaa/FolderSorter",
+        "image": "/assets/images/arum-lilies-stream.jpg"
+    }
+]
