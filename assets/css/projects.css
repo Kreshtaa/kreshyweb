@@ -118,6 +118,19 @@ main {
     outline-offset: -3px;
 }
 
+.cta-heading {
+    margin-top: 2rem;
+}
+
+.contact-cta {
+    align-self: center;
+    margin-top: 0.5rem;
+}
+
+.cta-heading, .cta-intro {
+    margin-bottom: 1rem;
+}
+
 .project-grid {
     display: grid;
     grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
