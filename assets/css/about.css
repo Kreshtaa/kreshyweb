@@ -24,6 +24,7 @@ section p, section ul, main dl {
 section ul {
     list-style: none;
     font-family: var(--font-mono);
+    font-weight: 700;
     text-transform: uppercase;
     font-size: var(--text-small);
 }
@@ -33,6 +34,7 @@ section ul li {
 
 dt {
     font-family: var(--font-mono);
+    font-weight: 700;
     text-transform: uppercase;
     font-size: var(--text-small);
 }
