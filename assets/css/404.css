@@ -1,0 +1,34 @@
+:root {
+    --main-card-bg: #ffffff4d;
+}
+
+main {
+    max-width: 800px;
+    width: 80vw;
+    margin: 32px auto;
+    display: flex;
+    flex-direction: column;
+    /* justify-content: center works because the global body element has min-height of 100dvh 
+    and main has flex: 1 so it gets whatever's left over from the header and footer. */
+    justify-content: center;
+}
+
+.error-body {
+    display: flex;
+    flex-direction: column;
+    padding: clamp(1.25rem, 4vw, 2rem);
+    border-radius: 12px;
+    background-color: var(--main-card-bg);
+    box-shadow: var(--header-shadow);
+}
+
+.error-body h1 {
+    margin-bottom: 1rem;
+
+}
+
+.error-body a {
+    margin-top: 2rem;
+    text-align: center;
+    align-self: flex-end;
+}
