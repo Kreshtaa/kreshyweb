@@ -22,7 +22,7 @@ jobs:
         run: node .github/scripts/generate-sitemap.js
       - name: Validate sitemap and project data
         run: |
-          xmllint --noout sitemap.xml
+          python3 -c "import xml.dom.minidom; xml.dom.minidom.parse('sitemap.xml')"
           python3 -m json.tool assets/data/projects.json > /dev/null
       - name: Commit updated sitemap
         run: |
