@@ -75,8 +75,7 @@ function normalizeMessage(text) {
 }
 
 function isBlank(text) {
-    if (text === "") return true;
-    return false;
+    return text === "";
 }
 
 function isBotMessage() {
