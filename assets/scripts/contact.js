@@ -104,7 +104,9 @@ async function sendMessage(data) {
     });
 
     if (!response.ok) {
-        throw new Error(`Send failed with status ${response.status}`);
+        const error = new Error(`Send failed with status ${response.status}`);
+        error.status = response.status;
+        throw error;
     }
 }
 
@@ -139,9 +141,13 @@ async function handleSubmit(event) {
     try {
         await sendMessage(data);
         setFormState("success");
-    } catch {
+    } catch (error) {
         setFormState("error");
-        toggleErrorBanner(true, "Your message couldn't be sent. Please try again.");
+        if (error.status === 400) {
+            toggleErrorBanner(true, "Your message did not meet the criteria. Please check your inputs.");
+        } else {
+            toggleErrorBanner(true, "Your message could not be sent. Please try again.");
+        }
     }
 }
 
