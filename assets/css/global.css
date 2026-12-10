@@ -163,7 +163,7 @@ main {
     align-items: center;
 }
 
-.navbtn, .socialbtn, .cta-btn, .footerlink, .hamburger, .navbtn:visited, .socialbtn:visited, .cta-btn:visited, .footerlink:visited, .hamburger:visited {
+.navbtn, .socialbtn, .cta-btn, .footerlink, .hamburger, .navbtn:visited, .socialbtn:visited, .cta-btn:visited, .footerlink:visited {
     text-decoration: none;
     font-family: var(--font-mono);
     color: inherit;
