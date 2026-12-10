@@ -1,0 +1,19 @@
+User-agent: *
+Disallow: /api/
+
+User-agent: GPTBot
+User-agent: ClaudeBot
+User-agent: CCBot
+User-agent: Google-Extended
+User-agent: Applebot-Extended
+User-agent: Meta-ExternalAgent
+User-agent: Bytespider
+User-agent: ImagesiftBot
+User-agent: Diffbot
+User-agent: Ai2Bot
+User-agent: Ai2Bot-Dolma
+User-agent: Timpibot
+User-agent: Webzio-Extended
+Disallow: /
+
+Sitemap: https://kreshy.com/sitemap.xml
