@@ -6,26 +6,23 @@ const subjectInput = form.elements.subject;
 const topicInput = form.elements.topic;
 const messageInput = form.elements.message;
 
-/* Helper function that's called by the toggleErrorBanner listener to close the banner. */
+const dismissBtn = document.getElementById("error-dismiss-btn");
+const errorBanner = document.getElementById("error-banner");
+const errorBannerMessage = document.getElementById("error-banner-message");
+
 function bannerDismissHandler() {
     toggleErrorBanner(false);
 }
 
 /* the value of 'isVisible' passed to this function must be a boolean true or false */
 function toggleErrorBanner(isVisible, message = "") {
-    const errorBanner = document.getElementById("error-banner");
-    const errorBannerMessage = document.getElementById("error-banner-message");
-    const dismissBtn = document.getElementById("error-dismiss-btn");
-
     if (isVisible) {
-        dismissBtn.addEventListener("click", bannerDismissHandler);
         errorBanner.hidden = false;
         /* Clearing the existing textContent makes screen readers announce the change in theory. Have not tested this. */
         errorBannerMessage.textContent = "";
         errorBannerMessage.textContent = message;
     } else {
         errorBanner.hidden = true;
-        dismissBtn.removeEventListener("click", bannerDismissHandler);
     }
 }
 
@@ -154,3 +151,5 @@ nameInput.addEventListener("input", clearCustomValidity);
 messageInput.addEventListener("input", clearCustomValidity);
 nameInput.addEventListener("change", checkBlankField);
 messageInput.addEventListener("change", checkBlankField);
+
+dismissBtn.addEventListener("click", bannerDismissHandler);
