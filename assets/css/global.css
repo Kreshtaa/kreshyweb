@@ -262,10 +262,6 @@ a:active {
         justify-content: space-between;
     }
 
-    .burgerdiv p {
-        display: inline-block;
-    }
-
     .hamburger {
         display: none;
     }
