@@ -18,8 +18,10 @@ const pageFiles = execFileSync("git", ["ls-files", "*.html"]) //queries git for 
     .split("\n")
     .filter(isPageFile);
 
+// projects.html is just a wrapper so it should get updated even if the changes are in the json being fed into it.
 function getLastModified(fileName) {
-    const date = execFileSync("git", ["log", "-1", "--format=%cs", "--", fileName]).toString().trim(); // runs 'git log -1 --format=%cs -- fileName' and converts output to usable format
+    const paths = fileName === "projects.html" ? [fileName, "assets/data/projects.json"] : [fileName];
+    const date = execFileSync("git", ["log", "-1", "--format=%cs", "--", ...paths]).toString().trim();
     return date || new Date().toISOString().slice(0, 10);
 }
 
