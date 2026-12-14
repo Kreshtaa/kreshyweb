@@ -38,8 +38,8 @@ The following table describes what does what in my site:
 | **Vanilla JavaScript** | Adds interactivity to the site - like contact form behavior, the navigation menu, and the project cards. |
 | **JSON** | Holds the content for each project card on the projects page. Adding any projects only requires appending the existing JSON with a matching entry for the new project. |
 | **Cloudflare Pages** | Acts as the server hosting the website. It deploys the site directly from this repository on every push, and serves it to users super fast. Plus compared to self-hosting the site at home on my home server which would put my home network at risk, it is way safer since they absorb the abuse for me. Also decreases maintenance overhead on my home server, which is always a plus. |
-| **Cloudflare Worker** | A serverless HTTP API endpoint that normalizes, validates, and hands off contact form submissions to Resend's API for email delivery (more about that next). |
-| **Resend** | An email delivery service that takes my contact form submissions after the Cloudflare worker has done its magic on them, and delivers them to my inbox. Essentially, it's a fancy mailman. |
+| **Cloudflare Pages Functions** | A serverless HTTP API endpoint that normalizes, validates, and hands off contact form submissions to Resend's API for email delivery (more about that next). |
+| **Resend** | An email delivery service that takes my contact form submissions after the Cloudflare Pages Functions script has done its magic on them, and delivers them to my inbox. Essentially, it's a fancy mailman. |
 
 ## External assets used:
 This website uses a few externally sourced assets which I have outlined below along with their licensing info:
@@ -65,7 +65,7 @@ Then open your browser and navigate to http://localhost:8000
 
 **Note:** Depending on your python version and/or operating system, you may need to replace "`python`" in that command with "`python3`".
 
-You should probably also be aware that the contact form will not work locally without heavy tweaking it was never intended for. The client-side checks do work, but the `worker.js` example worker script is not meant to run locally. It was always meant to run from Cloudflare Workers with a Resend API key in its built-in secrets manager.
+You should probably also be aware that the contact form will not work locally without `npx wrangler pages dev .` and a Resend API key in a `.dev.vars` file. But even then, it was never intended for that. It was always meant to run on Cloudflare's side in place of a traditional worker backend, with a Resend API key in the Pages built-in secrets manager. 
 
 ### Why is a local server necessary?
 Good question! Strictly speaking it's not - but it is if you want the projects page to work properly. The projects page loads the data for the project cards via `fetch` - browsers do **not** like that when you're running the site locally as `file://`. Therefore the easy fix is a local HTTP server.
