@@ -1,9 +1,9 @@
 /*
-    This script is not meant to be a client-side script, nor is it called in any of the HTML files.
-    It exists purely to make building the worker more tolerable compared to writing it live on
-    the Cloudflare Workers dashboard, where the code will later live.
+    This script is a Cloudflare Pages Functions script that is not meant to run client-side. 
+    It is used by Cloudflare in place of a traditional worker - it will not work without a
+    Resend API key passed in.
 
-    No secrets are published in this copy, only the validation logic is exposed, which from a safety standpoint
+    No secrets are published in this file, only the validation logic is exposed, which from a safety standpoint
     is more of a bot risk than a critical vulnerability. I have accepted that tradeoff for transparency,
     reproducibility, and ease of maintenance.
 */
