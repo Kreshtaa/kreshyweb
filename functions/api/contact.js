@@ -8,24 +8,9 @@
     reproducibility, and ease of maintenance.
 */
 
-export default {
-    async fetch(request, env, ctx) {
-        const url = new URL(request.url);
-
-        if (url.pathname !== "/api/contact") {
-            return new Response("Not found", { status: 404 });
-        }
-
-        if (request.method !== "POST") {
-            return new Response("Method not allowed", {
-                status: 405,
-                headers: { "Allow": "POST" },
-            });
-        }
-        
-        return handleContact(request, env);
-    },
-};
+export function onRequestPost(context) {
+    return handleContact(context.request, context.env);
+}
 
 // sets a size limit for the request body to reject oversized request bodies before they take up memory and/or processing power.
 const MAX_BODY_LENGTH = 5000;
