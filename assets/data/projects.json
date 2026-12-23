@@ -9,7 +9,7 @@
     {
         "id": "kreshyweb",
         "name": "kreshy.com",
-        "description": "This very same website, my own personal website and playground, built with vanilla HTML, CSS, and JavaScript. Hosted on Cloudflare Pages, which pulls and deploys the site from its GitHub repository, with a Cloudflare Worker forwarding contact form submissions to Resend for email delivery. It took me a while to put together since I wrote it from scratch. Goes to show that simple isn't always easy, but all in all it was a good learning experience and worth the time spent.",
+        "description": "This very same website, my own personal website and playground, built with vanilla HTML, CSS, and JavaScript. Hosted on Cloudflare Pages, which pulls and deploys the site from its GitHub repository, with a Cloudflare Pages Functions script forwarding contact form submissions to Resend for email delivery. The repository follows a PR/merge workflow and has a light CI action baked in as well. It took me a while to put together since I wrote it from scratch. Goes to show that simple isn't always easy, but all in all it was a good learning experience and worth the time spent.",
         "repo": "https://github.com/Kreshtaa/kreshyweb",
         "image": "/assets/images/mill-house-roses.jpg"
     },
